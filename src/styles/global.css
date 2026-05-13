@@ -1,0 +1,78 @@
+:root {
+  --font-serif: "Merriweather", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, "Times New Roman", serif;
+  --font-sans: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  --text-color: #1f2937;
+  --muted-text-color: #4b5563;
+  --bg-color: #f8f6f1;
+  --surface-color: #ffffff;
+  --border-color: #d1d5db;
+  --radius: 10px;
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--text-color);
+  background:
+    radial-gradient(circle at top right, #fff8e8 0%, transparent 38%),
+    radial-gradient(circle at bottom left, #f2efe6 0%, transparent 44%),
+    var(--bg-color);
+  line-height: 1.6;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+
+img,
+svg,
+video,
+canvas {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  padding: 0.5rem 0.85rem;
+  background: var(--surface-color);
+  box-shadow: var(--shadow-sm);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin-top: 0;
+  line-height: 1.25;
+}
+
+p {
+  margin-top: 0;
+  color: var(--muted-text-color);
+}
